@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Hybrid Architectures for Artistic Text-to-Image Generation: Survey Resources"
+message: >
+  If you use these resources, please cite the corresponding manuscript
+  submitted to The Visual Computer.
+authors:
+  - family-names: Kakde
+    given-names: Yogesh
+  - family-names: Dash
+    given-names: Sandeep Kumar
+  - family-names: Das
+    given-names: Ranjita
+license: MIT
+repository-code: "https://github.com/ykakde/artistic-text-to-image-hybrid-survey"
