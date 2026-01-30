@@ -1,0 +1,6 @@
+Pressure ID,Pressure Name,Description,Design Implications
+P1,Style & Disentanglement,"The ability to control stylistic attributes independently from semantic content without unintended global changes.","Modular latent spaces; explicit style representations; hybrid GAN designs"
+P2,Semantic Alignment & Abstraction,"Difficulty in interpreting abstract, metaphorical, or compositional prompts beyond literal meanings.","Language-aware hybrids; semantic decomposition; diffusion–language integration"
+P3,Aesthetic & Subjective Quality,"Mismatch between quantitative metrics and human judgments of artistic quality and creativity.","Preference modeling; human-in-the-loop optimization; perceptual evaluation"
+P4,Narrative & Long-Horizon Consistency,"Ensuring identity, structural, and thematic coherence across iterative or multi-step generations.","Multi-stage pipelines; sequential generation; memory-aware architectures"
+P5,Interactive & Local Control,"Enabling localized, iterative user edits without altering unrelated image regions.","Control-augmented architectures; attention manipulation; editing-aware designs"

@@ -1,0 +1,8 @@
+Evaluation Metric Type,What It Measures,Pressures Addressed,Key Limitations
+Distributional fidelity,"Similarity between generated and reference image distributions","P1; P2","Insensitive to semantics, creativity, and subjective quality"
+Classification-based scores,"Confidence and diversity based on pretrained classifiers","P1; P4; P5","Weak correlation with human judgment and artistic value"
+Semantic alignment metrics,"Text–image correspondence in joint embedding spaces","P3; P5","Struggles with abstraction, metaphor, and symbolism"
+Aesthetic scoring,"Perceptual appeal based on learned or handcrafted features","P2","Dataset bias and limited cultural generalisation"
+Preference-based evaluation,"Alignment with human judgments and subjective preferences","P2; P3","Costly data collection and potential bias amplification"
+Creativity and novelty metrics,"Deviation from training distributions or concept recombination","P3","Partial coverage of creativity and limited interpretability"
+Human evaluation protocols,"Qualitative assessment of quality, coherence, and usability","P1; P2; P3; P4; P5","Low scalability and reproducibility challenges"
